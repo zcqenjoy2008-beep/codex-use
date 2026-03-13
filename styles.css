@@ -1,0 +1,150 @@
+:root {
+  --bg: #f7f6fb;
+  --text: #1f2230;
+  --subtle: #5e6473;
+  --card: #ffffff;
+  --accent: #7c4dff;
+  --accent-2: #c4b5fd;
+  --shadow: 0 10px 25px rgba(51, 44, 92, 0.08);
+}
+
+body.dark {
+  --bg: #11131a;
+  --text: #f3f4f8;
+  --subtle: #afb5c6;
+  --card: #1b1f2b;
+  --accent: #a78bfa;
+  --accent-2: #312e81;
+  --shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+.container {
+  width: min(960px, 92vw);
+  margin: 0 auto;
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff;
+  padding: 4.5rem 0 4rem;
+}
+
+.eyebrow {
+  opacity: 0.9;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.3rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+}
+
+.subtitle {
+  max-width: 720px;
+  margin: 1rem 0 1.6rem;
+  opacity: 0.95;
+}
+
+.btn {
+  display: inline-block;
+  background: #fff;
+  color: #5535bf;
+  text-decoration: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+main {
+  margin: -2rem auto 2rem;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 1.3rem 1.4rem;
+  box-shadow: var(--shadow);
+}
+
+.entry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.meta {
+  color: var(--subtle);
+  font-size: 0.9rem;
+}
+
+h2,
+h3 {
+  line-height: 1.35;
+}
+
+blockquote {
+  margin: 1rem 0 0;
+  border-left: 4px solid var(--accent);
+  padding-left: 0.8rem;
+  color: var(--subtle);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin: 0.8rem 0 0.4rem;
+}
+
+.stats div {
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  border-radius: 12px;
+  padding: 0.75rem;
+}
+
+.stats strong {
+  display: block;
+  font-size: 1.6rem;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0 0 2rem;
+}
+
+button {
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 10px;
+  padding: 0.55rem 0.9rem;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
